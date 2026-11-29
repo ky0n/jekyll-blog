@@ -17,25 +17,17 @@ Email: [mail@hendrik-schick.me](mailto:mail@hendrik-schick.me)
 
 Diese Website erhebt und verarbeitet personenbezogene Daten nur im Rahmen der geltenden Datenschutzgesetze, insbesondere der Datenschutz-Grundverordnung (DSGVO) und des Schweizer Datenschutzgesetzes (DSG).
 
-## Google Analytics
+## Reichweitenmessung (Umami)
 
-Diese Website nutzt Google Analytics, einen Webanalysedienst der Google Ireland Limited (&bdquo;Google&ldquo;), Gordon House, Barrow Street, Dublin 4, Irland.
+Zur Reichweitenmessung setze ich Umami ein, eine datenschutzfreundliche Open-Source-Software, die ich selbst auf einem Server der Hetzner Online GmbH in Deutschland betreibe. Umami setzt **keine Cookies** und speichert keine Informationen auf deinem Endger&auml;t.
 
-Google Analytics wird **nur nach deiner ausdr&uuml;cklichen Einwilligung** geladen (Opt-in &uuml;ber den Cookie-Banner). Ohne deine Zustimmung werden keine Analysedaten erhoben.
+Erfasst werden die aufgerufene Seite, die verweisende Website (Referrer), Browser, Betriebssystem, Ger&auml;tetyp, Bildschirmgr&ouml;sse, Sprache sowie das ungef&auml;hre Herkunftsland, die Region und die Stadt.
 
-Bei Einwilligung verwendet Google Analytics Cookies, die eine Analyse der Benutzung der Website erm&ouml;glichen. Die durch das Cookie erzeugten Informationen &uuml;ber deine Benutzung dieser Website werden in der Regel an einen Server von Google in den USA &uuml;bertragen und dort gespeichert.
+Deine IP-Adresse wird nicht gespeichert. Zur Z&auml;hlung von Besuchen wird aus ihr und dem User-Agent eine pseudonyme Kennung (Hash) gebildet, deren Berechnungsgrundlage monatlich wechselt, sodass keine Wiedererkennung &uuml;ber l&auml;ngere Zeitr&auml;ume m&ouml;glich ist. Die Daten werden nicht an Dritte weitergegeben und nur zusammengefasst ausgewertet. Sendet dein Browser das Signal &bdquo;Do Not Track&ldquo;, findet keine Erfassung statt.
 
-**IP-Anonymisierung:** Auf dieser Website ist die IP-Anonymisierung aktiviert. Deine IP-Adresse wird von Google innerhalb der EU/EWR gek&uuml;rzt, bevor sie an Server in den USA &uuml;bertragen wird.
+**Zweck:** Statistische Auswertung der Nutzung, um die Website und ihre Inhalte zu verbessern.
 
-**Zweck:** Die Verarbeitung erfolgt zur Analyse des Nutzerverhaltens und zur Verbesserung der Website.
-
-**Rechtsgrundlage:** Deine Einwilligung gem. Art. 6 Abs. 1 lit. a DSGVO.
-
-**Widerruf:** Du kannst deine Einwilligung jederzeit widerrufen, indem du die gespeicherten Cookie-Einstellungen in deinem Browser l&ouml;schst oder den Button unten klickst. Die Rechtm&auml;&szlig;igkeit der bis zum Widerruf erfolgten Datenverarbeitung bleibt unber&uuml;hrt.
-
-<button class="btn" onclick="localStorage.removeItem('cookie-consent'); location.reload();" style="margin: 1rem 0; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted); padding: 0.7rem 1.5rem; border-radius: 8px; font-weight: 600; cursor: pointer;">Cookie-Einstellungen zur&uuml;cksetzen</button>
-
-Weitere Informationen zu Google Analytics findest du in der [Datenschutzerkl&auml;rung von Google](https://policies.google.com/privacy).
+**Rechtsgrundlage:** Berechtigtes Interesse gem. Art. 6 Abs. 1 lit. f DSGVO bzw. Art. 31 Abs. 1 DSG an einer datensparsamen Reichweitenmessung.
 
 ## Google Fonts
 
@@ -49,7 +41,7 @@ Diese Website wird &uuml;ber GitHub Pages gehostet. Beim Zugriff auf die Website
 
 ## Cookies
 
-Diese Website verwendet nur technisch notwendige Cookies sowie das Google-Analytics-Cookie (nur nach Einwilligung). Ein Cookie zur Speicherung deiner Cookie-Entscheidung wird im Local Storage deines Browsers abgelegt.
+Diese Website verwendet keine Cookies und speichert keine Informationen auf deinem Endger&auml;t.
 
 ## Deine Rechte
 
@@ -70,4 +62,4 @@ Du hast zudem das Recht, dich bei einer Datenschutz-Aufsichtsbeh&ouml;rde zu bes
 
 Diese Datenschutzerkl&auml;rung kann gelegentlich aktualisiert werden. Die aktuelle Version ist stets auf dieser Seite abrufbar.
 
-*Stand: M&auml;rz 2026*
+*Stand: November 2026*
