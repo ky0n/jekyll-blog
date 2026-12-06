@@ -1,4 +1,6 @@
 ---
+lang: de
+locale: de_CH
 layout: page
 title: "Datenschutzerkl\u00E4rung"
 permalink: /datenschutz/

@@ -1,4 +1,6 @@
 ---
+lang: de
+locale: de_CH
 layout: post
 title:  "Magie in Java - Klassen mit besonderer Funktionalität"
 date:   2025-09-15 18:06:20 +0200

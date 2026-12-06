@@ -6,7 +6,7 @@ list_title: Blog
 <section class="intro">
   <img class="intro-photo" src="/assets/images/profil.jpg" alt="Hendrik Schick" width="120" height="120">
   <div class="intro-body">
-    <p class="intro-lead">Hendrik Schick</p>
+    <h1 class="intro-lead">Hendrik Schick</h1>
     <p class="intro-role">AI-native Fullstack &amp; DevOps Software Engineer · Zurich</p>
     <p class="intro-text">With deep industry experience in enterprise and insurance software, I build reliable backends, web frontends and cloud platforms with Java, Spring Boot, Angular and Kubernetes — with AI as a natural part of how I design, build and ship. Here I write about Java and software engineering.</p>
     <p class="intro-links">

@@ -1,4 +1,6 @@
 ---
+lang: de
+locale: de_CH
 layout: page
 title: Impressum
 permalink: /impressum/

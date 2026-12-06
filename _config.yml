@@ -24,6 +24,10 @@ description: >-
   Hendrik Schick – Fullstack, DevOps and AI-native Software Engineer in Zurich.
   Articles on Java, Spring, Kubernetes and software architecture.
 tagline: Software Engineer in Zurich
+lang: en
+locale: en_US
+twitter:
+  card: summary_large_image
 # Google Search Console - replace YOUR_CODE with your verification code from
 # https://search.google.com/search-console → Settings → Ownership verification → HTML tag
 # google_site_verification: YOUR_CODE
@@ -83,6 +87,26 @@ permalink: /blog/:title
 
 include:
   - favicon.ico
+
+exclude:
+  - TODO.md
+  - README.md
+  - favicon_old.ico
+  - test-results
+  - .idea
+  - .playwright-mcp
+  - "CV_*.pdf"
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og-default.png
+  - scope:
+      path: "cheatsheets"
+    values:
+      lang: de
+      locale: de_CH
 
 # Exclude from processing.
 # The following items will not be processed, by default.

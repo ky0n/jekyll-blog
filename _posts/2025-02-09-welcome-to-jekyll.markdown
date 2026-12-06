@@ -1,4 +1,6 @@
 ---
+lang: de
+locale: de_CH
 layout: post
 title:  "„Hello blog“ - mein neuer Blog/neue Webseite"
 date:   2025-02-09 14:54:44 +0100

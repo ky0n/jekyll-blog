@@ -1,4 +1,6 @@
 ---
+lang: de
+locale: de_CH
 layout: post
 title:  "MapMulti - die oft übersehene Stream Operation aus Java 16"
 date:   2025-06-04 17:50:42 +0100
