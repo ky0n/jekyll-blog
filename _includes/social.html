@@ -1,0 +1,10 @@
+<ul class="social-media-list">
+{%- for entry in site.minima.social_links -%}
+  <li>
+    <a rel="me" href="{{ entry.url }}" target="_blank" title="{{ entry.title }}" aria-label="{{ entry.title }}">
+      {%- capture icon_path %}icons/{{ entry.icon }}.svg{% endcapture -%}
+      {%- include {{ icon_path }} -%}
+    </a>
+  </li>
+{%- endfor -%}
+</ul>
