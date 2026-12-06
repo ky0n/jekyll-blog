@@ -32,20 +32,3 @@ layout: default
 
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": {{ page.title | jsonify }},
-  "datePublished": "{{ page.date | date_to_xmlschema }}",
-  "dateModified": "{{ page.date | date_to_xmlschema }}",
-  "author": {
-    "@type": "Person",
-    "name": "Hendrik Schick",
-    "url": "https://hendrik-schick.me"
-  },
-  "description": {{ page.description | default: page.excerpt | strip_html | jsonify }},
-  "url": "{{ site.url }}{{ page.url }}"
-}
-</script>
