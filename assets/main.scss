@@ -652,10 +652,15 @@ blockquote {
 }
 
 /* --- Swiss flag next to site title --- */
-.site-title .swiss-flag {
+.site-title .swiss-flag,
+.site-title .zurich-flag {
   display: inline-block;
   vertical-align: -2px;
   margin-left: 0.6em;
+}
+
+.site-title .zurich-flag {
+  margin-left: 0.35em;
 }
 
 
