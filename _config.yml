@@ -89,6 +89,13 @@ include:
   - favicon.ico
 
 exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
   - TODO.md
   - README.md
   - favicon_old.ico
