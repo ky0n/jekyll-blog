@@ -4,7 +4,7 @@ list_title: Blog
 ---
 
 <section class="intro">
-  <img class="intro-photo" src="/assets/images/profil.jpg" alt="Hendrik Schick" width="120" height="120">
+  <img class="intro-photo" src="/assets/images/profil-480.webp" alt="Hendrik Schick" width="120" height="120" fetchpriority="high">
   <div class="intro-body">
     <h1 class="intro-lead">Hendrik Schick</h1>
     <p class="intro-role">AI-native Fullstack &amp; DevOps Software Engineer · Zurich</p>

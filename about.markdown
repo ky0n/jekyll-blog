@@ -3,7 +3,7 @@ layout: page
 title: About
 permalink: /about/
 ---
-<img class="profile-photo" src="/assets/images/profil.jpg" alt="Hendrik Schick" width="200" height="200">
+<img class="profile-photo" src="/assets/images/profil-480.webp" alt="Hendrik Schick" width="200" height="200">
 
 ## Summary
 I'm a Fullstack & DevOps Software Engineer based in the Zurich area with over 5 years of professional experience in backend, frontend and cloud development. I hold a Master's in Computer Science from the Technical University of Darmstadt and a Bachelor's from HTWK Leipzig.
